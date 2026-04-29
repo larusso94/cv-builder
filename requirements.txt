@@ -1,0 +1,10 @@
+# Core
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# PDF generation (used by --pdf / --pdf-only flags)
+markdown>=3.5
+weasyprint>=62.0
+
+# PDF parsing (used by src/pdf_to_markdown.py)
+pymupdf>=1.24.0

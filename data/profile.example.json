@@ -1,0 +1,222 @@
+{
+  "personal_info": {
+    "name": "Alex Rivera",
+    "email": "alex.rivera@email.com",
+    "phone": "+34 600 000 000",
+    "location": "Barcelona, Catalonia, Spain",
+    "linkedin": "https://www.linkedin.com/in/alex-rivera-example/",
+    "github": "https://github.com/alexrivera-example",
+    "kaggle": "",
+    "website": ""
+  },
+  "professional_summary": {
+    "default": "MLOps Engineer with 3+ years of experience building and deploying production ML systems. Specialized in LLM-based applications, RAG architectures, and cloud-native MLOps pipelines across Azure, GCP, and AWS.",
+    "variations": {
+      "technical": "Senior MLOps Engineer with deep expertise in Kubernetes, Docker, PyTorch, and the NVIDIA stack (NIM, Triton, CUDA). Focused on production-ready GenAI systems, scalable inference serving, and experiment tracking with MLflow.",
+      "management": "AI/ML technical lead with experience managing cross-functional projects, mentoring engineers, and aligning technical delivery with business objectives across banking, energy, and pharma clients.",
+      "consulting": "Machine Learning Consultant with proven delivery of GenAI solutions for enterprise clients across banking (Sabadell), energy (Naturgy), and cybersecurity (INCIBE). Expert in LLM governance, RAG systems, and production deployment."
+    }
+  },
+  "psychological_profile": {
+    "work_style": {
+      "cognitive_approach": "Systems thinker. Prefers understanding full architecture before implementation. Top-down problem solver.",
+      "decision_making": "Evidence-based and pragmatic. Prioritizes production-ready solutions over theoretical elegance.",
+      "learning_style": "On-demand, project-driven. Acquires new skills when they unlock concrete impact.",
+      "execution_preference": "Platform builder over task executor. Motivated by systems that scale."
+    },
+    "core_motivators": {
+      "primary": [
+        "Building platforms and architectures that enable multiple teams and use cases",
+        "Technical excellence in production: observability, security, cost optimization",
+        "Working with cutting-edge technologies: GenAI, RAG, NVIDIA stack"
+      ],
+      "secondary": [
+        "Knowledge transfer and team enablement",
+        "Complex technical challenges requiring systemic thinking",
+        "Delivering measurable client impact"
+      ],
+      "demotivators": [
+        "Low-quality technical environments with no engineering standards",
+        "Excessive bureaucracy disconnected from delivery",
+        "Purely repetitive work with no learning opportunity"
+      ]
+    },
+    "strengths": {
+      "technical": [
+        "End-to-end system integration: cloud, security, deployment, evaluation",
+        "Production-first mindset: CI/CD, containers, experiment tracking as core practice",
+        "Multi-domain fluency: bridges ML, DevOps, cloud, security"
+      ],
+      "professional": [
+        "Technical leadership: capable of leading projects end-to-end",
+        "Client-facing communication: direct engagement with enterprise stakeholders",
+        "Rapid adaptation across domains and tech stacks"
+      ],
+      "personal": [
+        "Continuous learning drive: multiple certifications per year",
+        "Resilient problem-solver under corporate and technical constraints",
+        "Clear ethical framework in professional settings"
+      ]
+    },
+    "growth_areas": {
+      "operational": [
+        "Perfectionism management: tendency toward over-engineering under time pressure",
+        "Delegation: building trust in team execution and defining clear handoff points"
+      ],
+      "interpersonal": [
+        "Tolerance for organizational ambiguity",
+        "Stakeholder communication calibration for non-technical audiences"
+      ],
+      "strategic": [
+        "Avoid over-engineering: practice brutal simplicity first, iterate later",
+        "Explicit 3-5 year career architecture"
+      ]
+    }
+  },
+  "experience": [
+    {
+      "company": "Apex Consulting Group",
+      "title": "Machine Learning Consultant",
+      "start_date": "2025-01",
+      "end_date": "present",
+      "location": "Barcelona, Spain",
+      "work_mode": "hybrid",
+      "description": "Built and integrated AI-based solutions for enterprise clients in pharma, banking, and energy sectors. Led technical onboarding and AI adoption across the Barcelona office.",
+      "achievements": [
+        "Defined and deployed RAG architecture for INCIBE cybersecurity use-case, reducing analyst triage time by 40%",
+        "Led deepfake detection pipeline end-to-end: preprocessing, model training, evaluation across FaceForensics++ and Celeb-DF datasets",
+        "Supported 5+ client engagements as technical lead across MLOps and GenAI workstreams"
+      ],
+      "keywords": ["RAG", "LangChain", "LLM", "Azure", "Docker", "Kubernetes", "MLflow", "Python", "GenAI", "MLOps"]
+    },
+    {
+      "company": "Apex Consulting Group",
+      "title": "Cyber Security Delivery Analyst",
+      "start_date": "2024-02",
+      "end_date": "2025-01",
+      "location": "Barcelona, Spain",
+      "work_mode": "hybrid",
+      "description": "Oversaw CI/CD security processes for a major banking client, ensuring OWASP compliance across 60+ initiatives.",
+      "achievements": [
+        "Coordinated security reviews for 60 development initiatives aligned to OWASP standards",
+        "Streamlined onboarding procedures for security team: reduced ramp-up time by 30%",
+        "Facilitated full knowledge transfer to new team with zero operational disruption"
+      ],
+      "keywords": ["CI/CD", "OWASP", "DevSecOps", "Cybersecurity", "Risk Assessment", "Banking"]
+    },
+    {
+      "company": "BIOREM Biomedical Engineering",
+      "title": "Junior Data Engineer",
+      "start_date": "2023-05",
+      "end_date": "2023-09",
+      "location": "Barcelona, Spain",
+      "work_mode": "onsite",
+      "description": "Drove digital transformation for a traditionally analog biomedical company. Built data infrastructure, ML classifiers, and led Microsoft 365 migration.",
+      "achievements": [
+        "Designed company-wide data model centralizing previously siloed assets",
+        "Built NLP entity recognition pipeline using custom classifiers for scientific literature",
+        "Led migration from local systems to Microsoft 365 and SharePoint"
+      ],
+      "keywords": ["Python", "NLP", "LLMs", "Data Engineering", "SharePoint", "Microsoft 365"]
+    },
+    {
+      "company": "Webhelp / Google Cloud Frontline",
+      "title": "Technical Solutions Representative",
+      "start_date": "2023-02",
+      "end_date": "2023-04",
+      "location": "Barcelona, Spain",
+      "work_mode": "remote",
+      "description": "Provided technical support for Google Cloud Platform products with focus on Big Data services.",
+      "achievements": [
+        "Resolved complex BigQuery, Vertex AI, and Dataflow technical issues for enterprise clients",
+        "Maintained high CSAT scores through clear technical documentation and bug reports"
+      ],
+      "keywords": ["BigQuery", "Vertex AI", "Dataflow", "GCP", "Kubernetes", "Docker", "SQL"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universitat Rovira i Virgili",
+      "degree": "Bachelor of Science",
+      "field": "Computer Engineering",
+      "start_year": 2018,
+      "end_year": 2022,
+      "location": "Tarragona, Spain"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Professional Machine Learning Engineer",
+      "issuer": "Google Cloud",
+      "date": "2025-10",
+      "expiry": "2027-10",
+      "credential_id": "",
+      "url": ""
+    },
+    {
+      "name": "Databricks Certified Generative AI Engineer Associate",
+      "issuer": "Databricks",
+      "date": "2025-06",
+      "expiry": "2027-06",
+      "credential_id": "147117046",
+      "url": ""
+    },
+    {
+      "name": "Microsoft Certified: Azure AI Engineer Associate",
+      "issuer": "Microsoft",
+      "date": "2025-03",
+      "expiry": "2026-03",
+      "credential_id": "A822B80348D6D021",
+      "url": ""
+    },
+    {
+      "name": "Microsoft Certified: Azure AI Fundamentals",
+      "issuer": "Microsoft",
+      "date": "2024-12",
+      "expiry": null,
+      "credential_id": "D5A5414B1F62603C",
+      "url": ""
+    },
+    {
+      "name": "Machine Learning Engineering for Production (MLOps) Specialization",
+      "issuer": "DeepLearning.AI",
+      "date": "2023-11",
+      "expiry": null,
+      "credential_id": "A3F9URVA844B",
+      "url": ""
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "SQL", "Bash"],
+    "frameworks": [
+      "PyTorch", "TensorFlow", "LangChain", "HuggingFace Transformers",
+      "FastAPI", "Pydantic", "Scikit-Learn"
+    ],
+    "tools": [
+      "Docker", "Kubernetes", "MLflow", "Terraform", "Git", "Azure DevOps",
+      "NVIDIA Triton Inference Server", "NVIDIA NIM", "CUDA",
+      "Spark", "Kafka", "Airflow", "Qdrant", "ChromaDB"
+    ],
+    "platforms": ["Azure", "GCP", "AWS", "Databricks"],
+    "soft_skills": [
+      "Technical leadership", "Client communication", "Cross-functional collaboration",
+      "Technical training and mentoring", "Architectural decision-making"
+    ]
+  },
+  "projects": [
+    {
+      "name": "Deepfake Detection Pipeline",
+      "description": "End-to-end pipeline for video deepfake detection: preprocessing, face alignment, SOTA model training and evaluation. Supports FaceForensics++ and Celeb-DF datasets.",
+      "tech_stack": ["Python", "PyTorch", "CUDA", "Docker", "MLflow"],
+      "outcome": "Production-ready modular pipeline supporting multiple datasets and model architectures with GPU optimization.",
+      "url": ""
+    },
+    {
+      "name": "Enterprise RAG System for Cybersecurity",
+      "description": "RAG-based system for INCIBE enabling automated threat intelligence retrieval and analyst decision support.",
+      "tech_stack": ["LangChain", "Azure OpenAI", "Qdrant", "FastAPI", "Docker", "Kubernetes"],
+      "outcome": "Reduced analyst triage time by 40% with production deployment on Azure AKS.",
+      "url": ""
+    }
+  ]
+}

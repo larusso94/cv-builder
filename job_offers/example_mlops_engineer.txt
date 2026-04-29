@@ -1,0 +1,57 @@
+MLOps / Platform Engineer
+ACME AI — Remote (EU timezone)
+
+---
+
+About ACME AI
+
+ACME AI builds developer tooling for ML teams at scale. Our platform handles
+model training, versioning, deployment, and monitoring across hybrid cloud
+environments. We're a Series B startup (~120 people) with customers across
+fintech, healthcare, and e-commerce.
+
+The Role
+
+We're looking for an MLOps / Platform Engineer to join our Infrastructure team.
+You will own the ML platform layer: from experiment tracking to model serving,
+helping data scientists ship models faster and more reliably.
+
+Responsibilities
+
+- Design and maintain CI/CD pipelines for ML workloads (training, evaluation,
+  deployment) using GitHub Actions and ArgoCD.
+- Build and operate the model registry and experiment tracking stack (MLflow,
+  DVC, or similar).
+- Manage Kubernetes-based infrastructure (EKS/GKE) for training jobs and
+  real-time inference endpoints.
+- Implement observability for deployed models: data drift detection, latency
+  monitoring, alerting.
+- Collaborate with data scientists to containerise workloads and establish
+  reproducibility standards.
+- Evaluate and adopt new open-source tooling (LLM serving, vector DBs, feature
+  stores).
+
+Requirements
+
+- 3+ years of experience in MLOps, platform engineering, or DevOps roles.
+- Proficiency in Python; experience writing production-grade tooling.
+- Hands-on Kubernetes (Helm, operators, resource quotas).
+- Experience with at least one ML framework (PyTorch, TensorFlow, or JAX).
+- Familiarity with IaC tools (Terraform, Pulumi, or CDK).
+- Strong understanding of Docker and container security best practices.
+
+Nice to Have
+
+- Experience with LLM deployment (vLLM, TGI, Triton Inference Server).
+- Familiarity with Ray or Dask for distributed compute.
+- Open-source contributions or public projects demonstrating platform work.
+- Knowledge of feature stores (Feast, Tecton) or data versioning (DVC, lakeFS).
+
+What We Offer
+
+- Fully remote with optional hub access in Berlin and London.
+- Competitive salary + equity (EMI options).
+- €2,000/year learning budget.
+- 25 days PTO + local public holidays.
+
+Apply by sending your CV and a short note about a platform challenge you solved.

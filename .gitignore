@@ -1,0 +1,48 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Outputs generados (CVs con datos personales)
+outputs/*
+!outputs/.gitkeep
+!outputs/README.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Credenciales y configuración sensible
+.env
+.env.local
+
+# Perfil personal (email, teléfono, historial laboral detallado)
+data/profile.json
+data/my_profile.json
+profile_content/
+
+# GitHub resume (submódulo con git propio)
+github-resume/
+
+# Job offers — keep personal applications private; only the example is tracked
+job_offers/*.txt
+job_offers/*.pdf
+!job_offers/example_*.txt
+
+# Logs
+*.log
